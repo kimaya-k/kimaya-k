@@ -50,6 +50,7 @@ Right now I'm building multi-hop agentic pipelines for clinical data at Humana �
 | **Chat Messaging Platform** 💭 | Multi-user chat system with real-time messaging, friend and block management, user auth, and profile customization | Java, Sockets, Swing | 🔗[repo](https://github.com/mattcling/Cs-180-Team-Project) |
 | **UNIX Shell** 🐚 | Fully-featured shell interpreter — pipes, I/O redirection, subshells, tab completion, wildcard globbing, raw-mode line editor | C++, Flex, Bison | — |
 | **Dynamic Memory Allocator** 💾 | Custom malloc from scratch — segregated free lists, boundary tag coalescing, thread safety, corruption detection | C, pthreads | — |
+| **CS348 Music Library** 🎵 | Relational music database with CRUD, dynamic filtering, and playlist management — parameterised queries, indexed tables, and explicit transaction isolation levels | Python, FastAPI, PostgreSQL, HTML/CSS | 🔗[repo](https://github.com/deshpank/cs348-project.git) |
 
 ---
 
